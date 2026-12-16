@@ -1,3 +1,76 @@
+# A flurry of pediatric data resource updates
+### December 16, 2026 | Release Notes
+
+The Childhood Cancer Data Initiative Data Catalog version 1.6.0 release includes the annual GENIE update and two new catalog resources: Vivli and New Approaches to Neuroblastoma Therapy (NANT). The global search feature now supports quick search of all catalog metadata and multi-word phrase matching. The User Guide is current with version 1.6.0 updates.
+
+### Statistics at a Glance
+
+#### v1.6.0 Summary
+
+- **38th** Release
+- **560** Datasets
+- **166** Resources
+  - **25** Analytical Tools
+  - **9** Biorepositories
+  - **10** Catalogs
+  - **22** Data Repositories
+  - **4** Knowledgebases
+  - **32** Programs
+  - **3** Projects
+  - **61** Registries
+
+### Data Updates
+
+#### New Resources and Datasets
+
+**2**   new resources have been added.
+
+- New Approaches to Neuroblastoma Therapy (NANT) 
+
+  - **New Dataset** – NANT Clinical Trials
+
+- Vivli
+
+  - **New Dataset** – Vivli Clinical Trials
+
+#### Existing Participating Resources and Datasets
+
+**4**   existing resources have been updated with additional data and information.
+
+- CancerModels.org
+  
+  - Updated counts
+ 
+- Childhood Cancer Data Initiative (CCDI)
+
+  - **New Dataset** – Childhood Cancer Data Initiative (CCDI): Metastatic Osteosarcoma snMultiome Profiling
+  - Updated dataset Childhood Cancer Data Initiative (CCDI): Molecular Characterization Initiative
+ 
+- Genomics Evidence Neoplasia Information Exchange (GENIE)
+
+  - **New Dataset** – GENIE_v20.0 (annual update; replaced GENIE_v19.0)
+ 
+- Pediatric Malignancies: Inventory of DCEG Research
+
+  - Updated counts
+ 
+### General Site Updates
+
+- The global search feature was enhanced to support search of multi-word phrases and return results for metadata.
+- Appendix A of the User Guide was updated to reflect resource addition, removal, and update dates.
+
+### Additional Support and Inquiries
+
+Users requiring any additional support or with any questions about the CCDC can contact the Childhood Cancer Data Initiative at    [NCIChildhoodCancerDataInitiative@mail.nih.gov](mailto:NCIChildhoodCancerDataInitiative@mail.nih.gov)   . Please include a name and a reference to the CCDC with the submitted inquiry.
+
+| Property | Value |
+| --- | --- |
+| id | catalog_release_12162026 |
+| version | v1.6.0 |
+| slug | The annual GENIE update and two new resources to explore |
+| contentType | Clinical,Genomics/Omics |
+
+
 # A fresh harvest of the latest pediatric datasets
 ### October 29, 2026 | Release Notes
 
